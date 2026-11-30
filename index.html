@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Jade Mae Costello: MSc Project Management student at UCD Smurfit with a background in law and accounting. Available from September 2027.">
+<title>Jade Mae Costello</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Cormorant+Garamond:wght@600&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* Layout: one left-aligned column, sticky tab bar, one tab at a time. Creamy white ground, black type in Libre Caslon (option F), Jade's name in rose pink, pink used only as small accents. */
+:root {
+  --bg: #fdfcfa;
+  --surface: #ffffff;
+  --ink: #1f1a1c;
+  --muted: #5e5659;
+  --line: #e9e3de;
+  --pink: #b85c7d;
+  --pink-soft: #f7eaee; --sand: #f8eff1;
+  --display: "Libre Caslon Display", "Big Caslon", Georgia, serif;
+  --serif: "Libre Caslon Text", Georgia, serif;
+  --body: "Figtree", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+html, body { background: #fdfcfa !important; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--ink); font-family: var(--body); font-size: 1.0625rem; line-height: 1.75; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 68rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3, .brand { font-family: var(--display); font-weight: 400; color: var(--ink); }
+p, li, figcaption { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.12; margin: 0; }
+p { margin: 0; max-width: 65ch; }
+a { color: var(--ink); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; border-radius: 2px; }
+
+/* Header and tabs */
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2.5rem; padding-block: 1.1rem; }
+@media (min-width: 761px) { header nav { flex: 1 1 0; display: flex; justify-content: flex-end; } header nav ul { justify-content: flex-end; max-width: 40rem; } }
+.brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; flex: none; }
+.brand .mark { width: 3rem; height: 3rem; flex: none; }
+.brand .wm { display: grid; font-size: 1.5rem; line-height: .95; }
+.brand .wm span:first-child { color: var(--ink); }
+.brand .wm span:last-child { color: var(--pink); }
+@media (max-width: 760px) { .brand .mark { width: 2.5rem; height: 2.5rem; } .brand .wm { font-size: 1.25rem; } }
+.menu-toggle { display: none; font: inherit; font-size: .92rem; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 2px; padding: .4rem .9rem; cursor: pointer; }
+.menu-toggle:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+@media (max-width: 760px) {
+  .menu-toggle { display: inline-block; }
+  header nav { flex-basis: 100%; }
+  header nav ul { display: none; flex-direction: column; gap: 0; padding-top: .5rem; }
+  header.open nav ul { display: flex; }
+  header nav li a { display: block; padding-block: .6rem; border-bottom: 1px solid var(--line); }
+  header nav li:last-child a { border-bottom: 0; }
+}
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem 1.9rem; }
+nav a { font-size: 1.05rem; color: var(--muted); text-decoration: none; padding-block: .25rem; border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
+nav a:hover { border-bottom-color: var(--line); }
+nav a:hover { color: var(--ink); }
+nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--pink); }
+
+/* Sections */
+main .wrap { padding-block: 3.5rem 5rem; }
+section { display: grid; gap: 2.5rem; scroll-margin-top: 6rem; }
+.label { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.page-head { display: grid; gap: 1rem; }
+.page-head h1 { font-size: clamp(2.4rem, 5.5vw, 3.8rem); }
+.page-head p { font-size: 1.15rem; color: var(--muted); }
+
+.hero-top { display: grid; gap: 1.5rem; background: var(--sand); box-shadow: 0 0 0 100vmax var(--sand); clip-path: inset(0 -100vmax); padding-block: 3.5rem; margin-top: -3.5rem; }
+.mast-top { display: flex; justify-content: space-between; gap: .5rem 1rem; flex-wrap: wrap; border-bottom: 1px solid var(--ink); padding-bottom: .7rem; }
+.mast-bot { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 2rem; align-items: center; border-top: 1px solid var(--line); padding-top: 1.75rem; }
+.mast-bot .role { margin: 0 0 1.1rem; }
+@media (max-width: 600px) { .mast-bot { grid-template-columns: minmax(0, 1fr) 9rem; gap: 1.25rem; } .mast-bot .portrait { padding: .35rem; } }
+.hero-top > * { min-width: 0; }
+.portrait { margin: 0; max-width: 19rem; justify-self: end; width: 100%; padding: .55rem; background: #ffffff; box-shadow: 0 4px 14px rgba(26,21,23,.08); box-sizing: border-box; }
+.portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.hero .places { display: flex; align-items: center; gap: .6rem; color: var(--muted); font-size: .95rem; margin: 0; }
+.hero .places::before { content: ""; width: 2rem; height: 1px; background: var(--pink); }
+@media (max-width: 760px) { .hero-top { padding-block: 2.5rem; } }
+.hero h1 { font-size: clamp(3rem, 10.5vw, 7.4rem); line-height: 1; letter-spacing: -.01em; color: var(--ink); }
+.hero .label { display: inline-flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+.hero .label span + span::before { content: "·"; margin-right: 1.1rem; color: var(--pink); }
+.hero .role { font-family: var(--display); font-size: clamp(1.3rem, 2.6vw, 1.7rem); line-height: 1.35; color: var(--ink); max-width: 30ch; }
+.hero .aim { font-size: 1.02rem; color: var(--muted); max-width: 52ch; }
+.wins { list-style: none; margin: .5rem 0 0; padding: 1.1rem 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.wins li { display: grid; gap: .2rem; align-content: start; min-width: 0; }
+.win-num { font-family: var(--display); font-size: 2rem; line-height: 1; color: var(--pink); font-variant-numeric: tabular-nums; }
+.wins li span:last-child { font-size: .85rem; line-height: 1.4; color: var(--muted); }
+@media (max-width: 480px) { .wins { grid-template-columns: minmax(0, 1fr); } .wins li { grid-template-columns: 4.5rem minmax(0, 1fr); align-items: baseline; gap: .75rem; } }
+
+.split { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.5rem 3rem; border-top: 1px solid var(--line); padding-top: 2rem; }
+.split > * { min-width: 0; }
+.split h2 { font-size: 1.65rem; }
+.stack { display: grid; gap: 1rem; }
+
+.story { font-size: 1.1rem; }
+.story p:first-child { font-size: 1.2rem; line-height: 1.6; }
+
+.links { display: flex; flex-wrap: wrap; gap: .75rem; }
+.links a { font-size: .92rem; text-decoration: none; color: var(--ink); padding: .6rem 1.2rem; border-radius: 2px; border: 1px solid var(--ink); }
+.links a:hover { border-color: var(--pink); color: var(--pink); }
+
+.skills { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2.5rem; }
+@media (max-width: 640px) { .skills { grid-template-columns: minmax(0, 1fr); } }
+.skills li { border-top: 1px solid var(--ink); padding-top: .9rem; }
+.skills h3 { font-size: 1.25rem; margin-bottom: .35rem; }
+.skills p { color: var(--muted); font-size: 1rem; }
+.flag { display: inline-block; vertical-align: -.05em; margin-left: .15rem; border-radius: 1px; box-shadow: 0 0 0 .5px rgba(26,21,23,.25); }
+.skills.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 800px) { .skills.three { grid-template-columns: minmax(0, 1fr); } }
+.beyond { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+@media (max-width: 640px) { .beyond { grid-template-columns: minmax(0, 1fr); } }
+.beyond li { border-top: 1px solid var(--line); padding: .7rem 0; }
+
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 2rem; }
+.timeline > li { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); gap: .25rem 2rem; }
+.timeline .when { font-size: .88rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: .3rem; }
+.timeline h2 { font-size: 1.3rem; }
+.timeline .where { color: var(--muted); margin-bottom: .4rem; }
+
+blockquote { margin: 0; display: grid; gap: .75rem; }
+blockquote::before { content: "\201C"; font-family: var(--display); font-size: 3.5rem; line-height: .6; color: var(--pink); }
+blockquote p { font-family: var(--display); font-size: 1.5rem; line-height: 1.45; }
+blockquote footer { font-size: .9rem; color: var(--muted); }
+
+.posts { list-style: none; margin: 0; padding: 0; display: grid; }
+.posts li { border-top: 1px solid var(--line); padding-block: 1.5rem; display: grid; gap: .4rem; }
+.posts li:last-child { border-bottom: 1px solid var(--line); }
+.posts h3 { font-size: 1.45rem; }
+.posts .meta { font-size: .75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .14em; }
+
+/* Home extras */
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: .5rem; }
+.cta-end { justify-content: center; margin-top: 0; }
+.btn { display: inline-block; background: #a64f6e; color: #fff; text-decoration: none; padding: .75rem 1.5rem; border-radius: 2px; font-size: .95rem; border: 1px solid #a64f6e; transition: background .2s, border-color .2s; }
+.btn:hover { background: var(--ink); border-color: var(--ink); }
+.li-link { display: inline-flex; align-items: center; gap: .5rem; color: var(--ink); text-decoration: none; font-size: .95rem; }
+.li-link:hover { color: var(--pink); }
+.places-strip { display: grid; gap: .9rem; justify-items: center; text-align: center; padding-block: 1.75rem; border-top: 1px solid var(--line); }
+.places-strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2.25rem; }
+.places-strip li { font-family: var(--display); font-size: clamp(1.1rem, 2.2vw, 1.4rem); color: var(--muted); }
+.places-strip a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); transition: color .15s, border-color .15s; }
+.places-strip a:hover { color: var(--ink); border-bottom-color: var(--pink); }
+.places-strip ul.logos { align-items: center; gap: 1.75rem 1.6rem; }
+.places-strip .logos a { display: block; border: 0; transition: transform .25s cubic-bezier(.2, .7, .2, 1); }
+.places-strip .logos a:hover, .places-strip .logos a:focus-visible { transform: scale(1.15); }
+.places-strip .logos img { display: block; width: auto; max-width: 100%; }
+@media (max-width: 640px) { .places-strip .logos img { zoom: .8; } .places-strip ul.logos { gap: 1rem 1.25rem; } }
+.edu-item, .timeline > li { scroll-margin-top: 6rem; }
+.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { from { background: var(--pink-soft); } to { background: transparent; } }
+.chapters { display: grid; gap: 3.5rem; }
+.chapter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; text-decoration: none; color: var(--ink); }
+.chapter:nth-child(even) .chapter-pic { order: 2; }
+.chapter-pic { display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 2px; }
+.chapter-pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.chapter:hover .chapter-pic img { transform: scale(1.02); }
+.chapter-text { display: grid; gap: .5rem; max-width: 26rem; }
+.chapter-title { font-family: var(--display); font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.15; }
+.chapter-body { color: var(--ink); }
+.chapter-more { color: #a64f6e; font-size: .95rem; font-weight: 600; margin-top: .3rem; }
+.chapter:hover .chapter-more { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) { .chapter { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; } .chapter:nth-child(even) .chapter-pic { order: 0; } .chapters { gap: 2.75rem; } }
+.previews { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: end; }
+.previews a { display: grid; gap: .9rem; text-decoration: none; color: var(--ink); }
+.preview-media { display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; background: var(--pink-soft); transition: opacity .2s; }
+.previews li:first-child .preview-media { aspect-ratio: 16 / 11; }
+.preview-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.preview-media.play span { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 50%; border: 1px solid var(--pink); color: var(--pink); padding-left: .2rem; }
+.preview-media.quote span { font-family: var(--display); font-size: 6rem; line-height: .5; color: var(--pink); padding-top: 2.2rem; }
+.preview-text { display: grid; gap: .2rem; }
+.preview-title { font-family: var(--display); font-size: 1.35rem; line-height: 1.2; }
+.previews a:hover .preview-media { opacity: .88; }
+.previews a:hover .preview-title { color: var(--pink); }
+@media (max-width: 760px) { .previews { grid-template-columns: minmax(0, 1fr); } .preview-media { aspect-ratio: 16 / 9; } }
+
+/* Motto */
+.motto { margin: 0; display: grid; gap: 1.25rem; justify-items: center; text-align: center; padding-block: 3rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.motto blockquote { justify-items: center; width: 100%; }
+.motto blockquote p { font-size: clamp(1.5rem, 3.2vw, 2.4rem); line-height: 1.35; max-width: none; width: 100%; text-wrap: balance; }
+.motto blockquote::before { content: none; }
+.motto .q { color: var(--pink); font-size: 1.35em; line-height: 0; vertical-align: -.12em; }
+
+/* Media placeholders */
+.media-slot { display: grid; place-items: center; background: var(--surface); border: 1px dashed #c9bcb3; border-radius: 4px; color: var(--muted); font-size: .9rem; text-align: center; padding: 1rem; max-width: 100%; }
+.media-slot.video { aspect-ratio: 16 / 9; position: relative; }
+.media-slot.video::before { content: "\25B6"; display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; border: 1px solid var(--pink); color: var(--pink); font-size: 1rem; padding-left: .2rem; margin: 0 auto .6rem; }
+.media-slot.video { grid-template-rows: auto auto; align-content: center; }
+.media-slot.photo { aspect-ratio: 4 / 5; }
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; max-width: 40rem; }
+.photo-grid figure { margin: 0; display: grid; gap: .5rem; align-content: start; min-width: 0; }
+.photo-grid img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; background: var(--surface); }
+.family-photos { display: flex; gap: 1rem; }
+.family-photos figure { margin: 0; flex-basis: 0; min-width: 0; }
+.family-photos figcaption { font-size: .85rem; color: var(--muted); margin-top: .5rem; }
+.family-photos img { display: block; width: 100%; height: auto; border-radius: 4px; }
+@media (max-width: 600px) { .family-photos { flex-direction: column; } }
+.family-photo { margin: 0; max-width: 36rem; }
+.family-photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.photo-grid.wide { max-width: none; }
+.photo-grid.wide img { aspect-ratio: 4 / 3; }
+@media (max-width: 600px) { .photo-grid.wide { grid-template-columns: minmax(0, 1fr); } }
+.photo-grid figcaption { font-size: .85rem; color: var(--muted); line-height: 1.4; }
+.todo-inline { border-bottom: 1px dashed #c9bcb3; color: var(--muted); }
+.testimonial { max-width: 46rem; }
+.testimonial blockquote p { font-size: 1.25rem; text-wrap: pretty; }
+.testimonial blockquote::before { content: none; }
+.testimonial blockquote p:first-of-type::before { content: "\201C"; color: var(--pink); margin-left: -.6em; padding-right: .08em; }
+.testimonial blockquote p:last-of-type::after { content: "\201D"; color: var(--pink); padding-left: .05em; }
+.testimonial blockquote p:first-of-type::before, .testimonial blockquote p:last-of-type::after { font-size: 2em; line-height: 0; vertical-align: -.38em; }
+
+/* Day in the life */
+.ditl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3rem; }
+.ditl-col { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+.ditl-col h2 { font-size: 1.65rem; }
+.ditl-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #1a1816; border-radius: 4px; }
+.ditl-note { color: var(--muted); font-size: .95rem; }
+.schedule { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--line); }
+.schedule li { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); align-items: baseline; }
+.schedule time { font-variant-numeric: tabular-nums; font-weight: 700; font-size: .9rem; letter-spacing: .04em; }
+@media (max-width: 760px) { .ditl { grid-template-columns: minmax(0, 1fr); } .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Travel */
+.country-count { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+.country-count .num { font-family: var(--display); font-size: 3.5rem; line-height: 1; color: var(--pink); }
+.country-count span:last-child { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.places { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.places li { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: .3rem .85rem; font-size: .9rem; }
+
+/* Education (option D) */
+.edu { display: grid; gap: 1.6rem; }
+.edu-item { display: grid; grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr) minmax(0, 10rem); gap: .2rem 1.5rem; align-items: start; }
+.edu-photo { margin: 0; display: grid; gap: .35rem; }
+.edu-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+.edu-photo figcaption { font-size: .8rem; color: var(--muted); }
+.edu-item .when { font-size: .85rem; color: var(--muted); padding-top: .4rem; font-variant-numeric: tabular-nums; }
+.edu-body { display: grid; gap: .25rem; min-width: 0; }
+.edu-body .deg { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: 1.6rem; line-height: 1.2; }
+.edu-body .meta { color: var(--muted); font-size: .95rem; }
+.edu-body p { font-size: .98rem; }
+@media (max-width: 640px) { .edu-item { grid-template-columns: minmax(0, 1fr); } .edu-photo { max-width: 14rem; } }
+
+/* Bullet points */
+.points { list-style: disc; margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; max-width: 65ch; }
+.points li::marker { color: var(--pink); }
+.points > li { display: list-item; }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 2.5rem 4rem; align-items: start; }
+.contact-grid > * { min-width: 0; }
+.contact-links { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--ink); }
+.contact-links li { display: grid; gap: .6rem; }
+.contact-links a {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "label arrow" "value arrow";
+  gap: .2rem 1.5rem; align-items: center; padding: 1.3rem 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none; color: var(--ink); transition: border-color .2s, transform .2s;
+}
+.contact-links .label { grid-area: label; }
+.contact-links .contact-value { grid-area: value; font-family: var(--display); font-size: clamp(1.15rem, 2.6vw, 1.5rem); overflow-wrap: anywhere; }
+.contact-links .arrow { grid-area: arrow; font-size: 1.4rem; color: var(--muted); transition: color .2s, transform .2s; }
+
+.contact-links a:hover .arrow { color: var(--pink); transform: translateX(3px); }
+.contact-links a:hover .contact-value { color: var(--pink); }
+
+@media (max-width: 760px) { .contact-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* FAQs */
+.faq { border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; padding-block: 1.25rem; font-family: var(--display); font-size: 1.35rem; line-height: 1.3; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--body); font-size: 1.4rem; color: var(--pink); flex: none; }
+.faq details[open] summary::after { content: "\2013"; }
+.faq summary:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
+.faq .answer { padding-bottom: 1.4rem; display: grid; gap: .8rem; }
+.faq .answer p { font-size: .98rem; line-height: 1.7; color: var(--muted); }
+.faq .answer ul { margin: .6rem 0; padding-left: 1.1rem; font-size: .98rem; line-height: 1.7; color: var(--muted); display: grid; gap: .4rem; }
+.faq .answer li b { color: var(--ink); font-weight: 600; }
+
+/* Placeholder: content Jade still needs to supply */
+.todo { border: 1px dashed #c9bcb3; background: var(--surface); border-radius: 4px; padding: .9rem 1.1rem; font-size: .95rem; color: var(--muted); }
+.todo::before { content: "To add"; display: block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--ink); margin-bottom: .2rem; }
+
+/* Gantt */
+.gantt { margin: 0; display: grid; gap: 1rem; }
+.gantt-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; }
+.gantt-head h2 { font-size: 1.65rem; }
+.legend { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .85rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: .45rem; }
+.legend i { width: 1.4rem; height: .55rem; border-radius: 2px; display: inline-block; }
+.g-chart { border-top: 1px solid var(--ink); position: relative; }
+.g-deps { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.g-deps path.dep { fill: none; stroke: #5e5659; stroke-width: 1.3; }
+.g-id { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.g-pct { font-size: .82rem; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.g-h { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.g-row { display: grid; grid-template-columns: 1.5rem minmax(0, 16.5rem) minmax(0, 1fr) 4.5rem; gap: .3rem 1rem; align-items: center; padding-block: .7rem; border-bottom: 1px solid var(--line); }
+.g-row.axis { padding-block: .5rem; border-bottom-color: var(--ink); }
+.g-name { font-size: .95rem; line-height: 1.3; }
+.g-name small { display: block; font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.g-track { position: relative; height: 1.1rem; }
+.g-row:not(.axis) .g-track { background-image: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px calc(100% / 5)); }
+.g-bar { position: absolute; top: .2rem; height: .7rem; border-radius: 2px; }
+.g-bar.work { background: var(--ink); }
+.g-bar.study { background: var(--pink); }
+.g-bar.plan { background: repeating-linear-gradient(135deg, var(--pink) 0 3px, #f0d5de 3px 6px); }
+.g-ms { position: absolute; top: .1rem; width: .8rem; height: .8rem; margin-left: -.4rem; background: var(--surface); border: 2px solid var(--pink); transform: rotate(45deg); }
+.g-today { position: absolute; top: -.4rem; bottom: -.4rem; width: 0; border-left: 1.5px dashed var(--pink); }
+.g-years { position: relative; height: 1.2rem; font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.g-years span { position: absolute; top: 0; }
+.g-years .today-tag { color: #a64f6e; font-weight: 700; }
+.g-note { font-size: .9rem; color: var(--muted); }
+@media (max-width: 640px) {
+  .g-row { grid-template-columns: 1.2rem minmax(0, 1fr) auto; }
+  .g-row .g-track, .g-row .g-years { grid-column: 1 / -1; grid-row: 2; }
+  .g-row.axis .g-h { display: none; }
+  .g-deps, .legend span:first-child { display: none; }
+  .g-years span:nth-child(even) { display: none; }
+}
+
+/* Project charter */
+.charter { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; box-shadow: 0 1px 0 var(--line); }
+.charter-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; padding: 1rem 1.5rem; border-bottom: 1px solid var(--ink); }
+.status { display: inline-flex; align-items: center; gap: .5rem; font-size: .85rem; font-weight: 600; }
+.status::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: #3f7d55; }
+.charter dl { margin: 0; display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.charter dt, .charter dd { margin: 0; padding: .9rem 1.5rem; border-bottom: 1px solid var(--line); }
+.charter dt { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); padding-top: 1.05rem; }
+.charter dd { font-size: 1rem; }
+.charter dl > :nth-last-child(-n+2) { border-bottom: 0; }
+.charter .proj { font-family: var(--display); font-size: 1.5rem; line-height: 1.2; }
+.charter ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .2rem; }
+.charter .done { color: var(--muted); }
+.charter .done::before { content: "\2713"; color: #3f7d55; margin-right: .5rem; }
+.charter .next::before { content: "\25CB"; color: var(--pink); margin-right: .5rem; }
+@media (max-width: 560px) { .charter dl { grid-template-columns: minmax(0, 1fr); } .charter dt { border-bottom: 0; padding-bottom: 0; } .charter dt, .charter dd, .charter-top { padding-inline: 1.1rem; } .charter dl > dt:nth-last-child(2) { border-bottom: 0; } }
+
+/* Risk register */
+.risks { width: 100%; border-collapse: collapse; font-size: .98rem; }
+.risks caption { text-align: left; }
+.risks th { text-align: left; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); padding: .6rem 1rem .6rem 0; border-bottom: 1px solid var(--ink); }
+.risks td { padding: 1rem 1rem 1rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.risks td:first-child { font-family: var(--display); font-size: 1.15rem; line-height: 1.35; width: 42%; }
+.risks td:last-child { color: var(--muted); }
+.lvl { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: .15rem .55rem; border-radius: 999px; background: var(--pink-soft); color: #8f3f5c; white-space: nowrap; }
+@media (max-width: 640px) {
+  .risks thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .risks tr { display: grid; gap: .4rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+  .risks td { display: block; padding: 0; border: 0; width: auto !important; }
+  .risks td[data-h]::before { content: attr(data-h) ": "; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+}
+
+/* In-production status cards */
+.prod { aspect-ratio: 16 / 9; display: grid; align-content: center; justify-items: start; gap: 1rem; padding: clamp(1.25rem, 4vw, 2.25rem); background: var(--sand); border-radius: 4px; }
+.prod .status::before { background: #c08a2e; }
+.prod p { font-family: var(--display); font-size: clamp(1.15rem, 2.4vw, 1.45rem); line-height: 1.3; max-width: 26ch; }
+.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem; font-size: .8rem; }
+.steps li { padding: .2rem .65rem; border-radius: 999px; border: 1px solid #e3cfd6; color: var(--muted); background: var(--surface); }
+.steps li.done { background: var(--ink); border-color: var(--ink); color: #fff; }
+.steps li.now { border-color: var(--pink); color: #8f3f5c; font-weight: 600; }
+.avail { display: grid; gap: .3rem; border-top: 1px solid var(--line); padding-top: 1.1rem; margin-top: .4rem; }
+.avail .status::before { background: #3f7d55; }
+.avail p { color: var(--muted); font-size: .98rem; }
+
+/* Why hire Jade */
+.why-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.why-list li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: .25rem 1.25rem; padding-block: 1.3rem; border-bottom: 1px solid var(--line); }
+.why-list .n { font-family: var(--display); font-size: 1.6rem; line-height: 1; color: var(--pink); }
+.why-list h3 { font-size: 1.4rem; margin-bottom: .3rem; }
+.why-list p { color: var(--muted); }
+.why-cta { display: inline-block; margin-top: 1.25rem; font-weight: 600; color: #a64f6e; text-decoration: none; }
+.why-cta:hover { text-decoration: underline; }
+
+.pets { display: grid; grid-template-columns: repeat(2, minmax(0, 15rem)); gap: 1rem; }
+.pet { margin: 0; max-width: 15rem; display: grid; gap: .4rem; }
+.pet img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
+.pet figcaption { font-size: .85rem; color: var(--muted); }
+/* Logo intro */
+.splash { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--bg); animation: splash-out .5s ease 1.3s forwards; cursor: pointer; }
+.splash-inner { display: flex; align-items: center; gap: 1.1rem; animation: splash-in .6s ease both; }
+.splash-mark { width: clamp(4rem, 14vw, 5.5rem); height: auto; }
+.splash .wm { display: grid; font-family: var(--display); font-size: clamp(2rem, 7vw, 2.8rem); line-height: .95; }
+.splash .wm span:last-child { color: var(--pink); }
+.splash.gone, .no-intro .splash { display: none; }
+@keyframes splash-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes splash-out { to { opacity: 0; visibility: hidden; } }
+/* Welcome card + full tour */
+.welcome { position: fixed; inset: 0; z-index: 40; display: grid; grid-template-columns: minmax(0, 480px); justify-content: center; align-items: center; padding: 1rem max(16px, env(safe-area-inset-right, 0px)) 1rem max(16px, env(safe-area-inset-left, 0px)); background: var(--bg); transition: opacity .6s ease; }
+.welcome.out { opacity: 0; pointer-events: none; }
+.welcome .box { width: 100%; min-width: 0; max-height: calc(100% - 2rem); overflow-y: auto; background: var(--bg); border-radius: 6px; box-shadow: 0 20px 60px rgba(31,26,28,.10); border: 1px solid var(--line); padding: 2.2rem 2rem 1.6rem; display: grid; gap: 1.2rem; transition: transform .5s ease; animation: w-in .5s ease both; }
+.welcome.out .box { transform: translateY(-24px) scale(.97); }
+.welcome .top { display: flex; align-items: center; gap: 1rem; }
+.welcome .top img { width: 64px; height: 64px; border-radius: 50%; flex: none; }
+.welcome .top small { display: block; color: var(--pink); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; }
+.welcome .top h2 { font-family: var(--display); font-weight: 400; font-size: 1.9rem; margin: 0; line-height: 1.1; }
+.welcome .rule { width: 2.5rem; height: 2px; background: var(--pink); }
+.welcome .log { display: grid; gap: .5rem; min-height: 11rem; align-content: start; }
+.welcome .log p { margin: 0; font-size: 1.05rem; animation: w-in .5s ease both; }
+.welcome .log p.me { color: var(--pink); font-weight: 600; }
+.welcome .dots { display: flex; gap: .3rem; padding: .5rem 0; }
+.welcome .dots i { width: 7px; height: 7px; border-radius: 50%; background: #a99ea2; animation: w-dot 1s infinite; }
+.welcome .dots i:nth-child(2) { animation-delay: .15s; } .welcome .dots i:nth-child(3) { animation-delay: .3s; }
+.welcome .foot { display: flex; justify-content: space-between; align-items: center; gap: .5rem; min-height: 2.6rem; }
+.welcome .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.welcome .chips button { font: inherit; font-size: .92rem; font-weight: 600; color: var(--pink); background: #fff; border: 1.5px solid var(--pink); border-radius: 999px; padding: .5rem 1.1rem; cursor: pointer; animation: w-in .3s ease both; }
+.welcome .chips button:hover, .welcome .chips button:focus-visible { background: var(--pink); color: #fff; }
+.welcome .skip, .tourbar .end { font: inherit; font-size: .85rem; color: var(--muted); background: none; border: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.tourbar { position: fixed; left: 50%; bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px)); z-index: 30; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: var(--ink); color: #fff; border-radius: 999px; padding: .5rem .5rem .5rem 1.2rem; display: flex; align-items: center; gap: 1rem; font-size: .9rem; transition: .4s ease; white-space: nowrap; box-shadow: 0 10px 30px rgba(31,26,28,.2); }
+.tourbar.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.tourbar b { color: #f2c6d5; font-weight: 600; }
+.tourbar .end { color: #cfc6c9; }
+.tourbar .next { font: inherit; font-size: .85rem; font-weight: 600; border: 0; border-radius: 999px; padding: .45rem .95rem; cursor: pointer; background: #fff; color: var(--ink); }
+@keyframes w-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes w-dot { 0%, 60%, 100% { opacity: .5; transform: none; } 30% { opacity: 1; transform: translateY(-4px); } }
+@media (max-width: 600px) { .welcome .box { padding: 1.6rem 1.2rem 1.2rem; } .welcome .top h2 { font-size: 1.6rem; } .tourbar { white-space: normal; width: calc(100% - 32px); justify-content: space-between; gap: .6rem; padding-left: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .welcome .box, .welcome .log p, .welcome .chips button { animation: none; } .welcome .dots i { animation: none; } }
+
+
+/* Experience table */
+.cv-all { display: grid; gap: 1.25rem; }
+.cvhead h2 { font-size: 1.9rem; }
+.catch { font-family: var(--display); font-size: 1.3rem; color: #a64f6e; margin-top: .3rem; }
+.cv2 { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.cv2 th { text-align: left; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); padding: .5rem 1rem .5rem 0; }
+.cv2 td { border-bottom: 1px solid var(--line); padding: 1rem 1rem 1rem 0; vertical-align: top; line-height: 1.55; }
+.cv2 td:first-child { width: 24%; } .cv2 td:last-child { width: 24%; }
+.cv2 td b { font-family: var(--display); font-weight: 400; font-size: 1.15rem; display: block; line-height: 1.25; }
+.cv2 td span { color: var(--muted); font-size: .85rem; }
+.cv2 .w { white-space: nowrap; color: var(--muted); }
+.cv2 i { display: inline-block; font-style: normal; font-size: .75rem; padding: .1rem .55rem; margin: 0 .3rem .3rem 0; border-radius: 999px; background: var(--pink-soft); color: #8f3f5c; }
+.cv2 tr { scroll-margin-top: 6rem; }
+@media (max-width: 700px) { .cv2 thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .cv2 tr { display: grid; gap: .3rem; padding-block: 1rem; border-bottom: 1px solid var(--line); } .cv2 td { border: 0; padding: 0; width: auto !important; white-space: normal; } }
+
+.awards { margin-top: .6rem; font-size: .95rem; } .awards .label { margin-right: .5rem; color: #a64f6e; }
+footer.site { background: #1f1a1c; color: #c9c0c3; margin-top: 2rem; }
+footer.site a { color: #fdfcfa; text-decoration: none; transition: color .15s; }
+footer.site a:hover { color: #e6a5bd; }
+footer.site nav a, footer.site nav a[aria-current="page"] { color: #fdfcfa; border-bottom: 0; }
+footer.site nav a:hover { color: #e6a5bd; }
+footer.site p { margin: 0; }
+.f-grid { padding-block: 3.5rem 2.5rem; display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; }
+.f-brand { display: grid; gap: .5rem; align-content: start; font-size: .95rem; }
+.f-logo { display: inline-flex; align-items: center; gap: .75rem; margin-bottom: .75rem; justify-self: start; }
+.f-logo .mark { width: 48px; height: 48px; }
+.f-logo .wm { display: grid; font-family: var(--display); font-size: 1.3rem; line-height: 1.05; }
+.f-logo .wm span:last-child { color: #e6a5bd; }
+.f-place { color: #fdfcfa; font-weight: 600; }
+.f-contact { margin-top: .5rem !important; line-height: 1.8; }
+.f-col h2 { font-family: inherit; font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #fdfcfa; margin: 0 0 1.1rem; }
+.f-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; font-size: 1rem; }
+.f-avail { margin-top: 1.5rem !important; font-size: .9rem; display: flex; align-items: baseline; gap: .5rem; }
+.f-avail span { width: 8px; height: 8px; border-radius: 50%; background: #6fbf8a; flex: none; transform: translateY(-1px); }
+.f-base { border-top: 1px solid rgba(253, 252, 250, .14); padding-block: 1.25rem 1.75rem; display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; font-size: .85rem; color: #a99fa3; }
+@media (max-width: 860px) { .f-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .f-brand { grid-column: 1 / -1; } }
+@media (max-width: 340px) { .f-grid { grid-template-columns: minmax(0, 1fr); } }
+
+@media (max-width: 640px) {
+  .split, .timeline > li { grid-template-columns: minmax(0, 1fr); }
+  main .wrap { padding-block: 2.25rem 3.5rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  section:not([hidden]) { animation: rise .35s ease-out both; }
+  @keyframes rise { from { transform: translateY(6px); } to { transform: none; } }
+}
+.msg { margin-top: 3rem; padding-top: 3rem; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 2.5rem 4rem; align-items: start; }
+.msg > * { min-width: 0; }
+.eyebrow-sm { font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #a64f6e; margin: 0 0 .6rem; }
+h2.eyebrow-sm { font-family: inherit; line-height: 1.4; }
+.msg-intro p.eyebrow-sm { color: #a64f6e; }
+.msg h2 { margin: 0 0 1rem; }
+.msg-intro p { color: var(--muted); max-width: 40ch; text-wrap: pretty; }
+.msg-intro .aside { margin-top: 1.25rem; font-size: .95rem; }
+.msg-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1.5rem; }
+.msg-form .req { grid-column: 1 / -1; margin: 0; font-size: .9rem; color: var(--muted); }
+.msg-form .field { display: grid; gap: .45rem; align-content: start; }
+.msg-form .full { grid-column: 1 / -1; }
+.msg-form label { font-weight: 600; font-size: .98rem; }
+.msg-form input, .msg-form select, .msg-form textarea { font: inherit; color: var(--ink); background: #fff; border: 1px solid #cfc6c1; border-radius: 2px; padding: .75rem .85rem; width: 100%; box-sizing: border-box; }
+.msg-form textarea { min-height: 9rem; resize: vertical; }
+.msg-form input:focus, .msg-form select:focus, .msg-form textarea:focus { outline: 2px solid var(--pink); outline-offset: 1px; border-color: var(--pink); }
+.msg-form .hint { font-size: .85rem; color: var(--muted); }
+.msg-form .send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.msg-form button.btn { cursor: pointer; font: inherit; }
+@media (max-width: 760px) { .msg, .msg-form { grid-template-columns: minmax(0, 1fr); } }
+.js-reveal .rv { opacity: 0; transform: translateY(56px); transition: opacity 1s ease-out, transform 1.1s cubic-bezier(.16, 1, .3, 1); transition-delay: var(--d, 0ms); will-change: opacity, transform; }
+.js-reveal .rv.fade { transform: none; }
+.js-reveal .rv.in { opacity: 1; transform: none; }
+.cv-sum { margin: 3rem auto 0; padding: 2.5rem 0; text-align: center; max-width: 44ch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); font-family: var(--display); font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.45; text-wrap: balance; }
+.cv-sum::before { content: "In short"; display: block; font-family: var(--sans, Figtree), sans-serif; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #a64f6e; margin-bottom: 1rem; }
+.skillset { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem; }
+.skillset h3 { font-family: var(--sans, Figtree), sans-serif; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #a64f6e; padding-bottom: .75rem; border-bottom: 1px solid var(--ink); }
+.skillset ul { list-style: none; margin: 0; padding: 0; }
+.skillset li { font-family: var(--display); font-size: 1.2rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 560px) { .skillset { grid-template-columns: minmax(0, 1fr); } }
+.skill-note { grid-column: 1 / -1; color: var(--muted); max-width: 62ch; margin: .5rem 0 0; text-wrap: pretty; }
+.edu-wrap { margin-bottom: 3rem; }
+.edu-wrap .edu { gap: 0; border-top: 1px solid var(--ink); }
+.edu-wrap .edu-item { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr) minmax(0, 6.5rem); padding-block: 1.1rem; border-bottom: 1px solid var(--line); }
+.edu-wrap .edu-body .deg { font-family: var(--display); font-weight: 400; font-size: 1.3rem; }
+.edu-wrap .edu-photo figcaption { display: none; }
+@media (max-width: 640px) { .edu-wrap .edu-item { grid-template-columns: minmax(0, 1fr) 5rem; } .edu-wrap .edu-item .when { grid-column: 1 / -1; } }
+.ea { background: var(--sand); box-shadow: 0 0 0 100vmax var(--sand); clip-path: inset(0 -100vmax); padding-block: 3rem; margin-bottom: 3rem; display: grid; gap: 1.5rem; }
+.ea-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.ea-card { background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 14px rgba(26,21,23,.07); display: grid; grid-template-rows: auto 1fr; }
+.ea-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 20%; display: block; }
+.ea-body { padding: 1.4rem 1.5rem 1.6rem; display: grid; gap: .5rem; align-content: start; }
+.ea-when { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #a64f6e; }
+.ea-body h3 { font-size: 1.7rem; }
+.ea-sch { color: var(--muted); }
+.ea-aw { border-top: 1px solid var(--line); padding-top: .8rem; margin-top: .3rem; font-size: .95rem; }
+.ea-aw span { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-right: .4rem; }
+@media (max-width: 700px) { .ea-grid { grid-template-columns: minmax(0, 1fr); } }
+.why-area { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #a64f6e; margin-bottom: .25rem; }
+.why-ready { margin-top: 1.25rem; font-weight: 600; }
+.skill-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.skill-tags li { font-size: .8rem; padding: .2rem .7rem; border-radius: 999px; background: var(--pink-soft); color: #8f3f5c; }
+.results { display: grid; gap: 1.1rem; border-top: 1px solid var(--line); padding-top: 2rem; }
+.results ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+.results li { display: grid; gap: .35rem; align-content: start; border-top: 2px solid var(--pink); padding-top: .9rem; min-width: 0; }
+.r-num { font-family: var(--display); font-size: clamp(2.4rem, 4.5vw, 3.2rem); line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.r-num.r-word { font-size: clamp(1.35rem, 2.2vw, 1.6rem); line-height: 1.1; padding-top: .2rem; }
+.results li span:last-child { font-size: .92rem; line-height: 1.45; color: var(--muted); }
+@media (max-width: 760px) { .results ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+
+</head>
+<body>
+<div class="splash" aria-hidden="true"><div class="splash-inner"><svg class="splash-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="2" fill="none" stroke="#1f1a1c" stroke-width="1.5"/><text x="24" y="29" text-anchor="middle" font-family="Libre Caslon Display, Georgia, serif" font-size="19" letter-spacing="1" fill="#1f1a1c">JMC</text><rect x="14" y="35" width="20" height="1.6" fill="#b85c7d"/></svg><span class="wm"><span>Jade Mae</span><span>Costello</span></span></div></div>
+<script>try { if (sessionStorage.getItem("seenIntro") || matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("no-intro"); else sessionStorage.setItem("seenIntro", "1"); } catch (e) {}</script>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Jade Mae Costello, home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="2" fill="none" stroke="#1f1a1c" stroke-width="1.5"/><text x="24" y="29" text-anchor="middle" font-family="Libre Caslon Display, Georgia, serif" font-size="19" letter-spacing="1" fill="#1f1a1c">JMC</text><rect x="14" y="35" width="20" height="1.6" fill="#b85c7d"/></svg><span class="wm"><span>Jade Mae</span><span>Costello</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    <nav aria-label="Main">
+      <ul id="main-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#experience">My Experience</a></li>
+        <li><a href="#day-in-the-life">See Me in Action</a></li>
+        <li><a href="#interests">Outside of education</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faqs">FAQs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <!-- HOME -->
+    <section id="home" class="hero" aria-labelledby="home-title">
+      <div class="hero-top">
+        <div class="mast-top"><span class="label">MSc Project Management</span><span class="label">BA Law and Accounting</span></div>
+        <h1 id="home-title">Jade Mae Costello</h1>
+        <div class="mast-bot">
+          <div>
+            <p class="role">Analytical like a solicitor, precise like an accountant and driven to deliver like a project manager</p>
+            <p class="places">Kerry · Dublin</p>
+          </div>
+          <figure class="portrait"><img src="images/portrait.jpg" alt="Jade Mae Costello smiling with her arms folded, wearing glasses and a black top"></figure>
+        </div>
+      </div>
+
+      <div class="split">
+        <h2>Hi, I'm Jade</h2>
+        <div class="stack">
+          <p>I'm a Law and Accounting graduate from the University of Limerick, now studying Project Management at UCD Smurfit. I love bringing people together, making a plan that works in the real world and seeing it through.</p>
+          <p>Here you'll find where I've worked, two days in my life on video, what my manager has to say and what I get up to outside of education.</p>
+        </div>
+      </div>
+
+      <div class="places-strip">
+        <span class="label">Where I've worked and studied</span>
+        <ul class="logos">
+          <li><a href="#edu-ucd"><img src="images/logos/ucd-colour.png" alt="UCD Michael Smurfit Graduate Business School" style="height:58px" loading="lazy"></a></li><li><a href="#edu-ul"><img src="images/logos/ul-colour.png" alt="University of Limerick" style="height:60px" loading="lazy"></a></li><li><a href="#job-alter-domus"><img src="images/logos/alterdomus-colour.png" alt="Alter Domus" style="height:26px" loading="lazy"></a></li><li><a href="#job-its4rent"><img src="images/logos/ppg-colour.png" alt="Property Partners Gallivan" style="height:58px" loading="lazy"></a></li><li><a href="#job-its4rent"><img src="images/logos/its4rent-colour.png" alt="Its4Rent" style="height:34px" loading="lazy"></a></li><li><a href="#job-bar"><img src="images/logos/sheahans-colour.png" alt="Francie Sheahan's Pub" style="height:66px" loading="lazy"></a></li><li><a href="#job-airbnb"><img src="images/logos/airbnb-colour.png" alt="Airbnb" style="height:34px" loading="lazy"></a></li>
+        </ul>
+      </div>
+
+      <div class="split why">
+        <h2>Why hire me?</h2>
+        <div>
+          <p style="font-family: var(--display); font-size: 1.35rem; line-height: 1.3; margin-bottom: 1.1rem;">I make plans that work in the real world, not just on paper.</p>
+          <ol class="why-list">
+            <li><span class="n">01</span><div><span class="why-area">Stakeholders</span><h3>I read the room</h3><p>I can talk to anyone and I know what each person needs from a project. I've been the main contact for weddings and events of up to 150 guests. Clients, suppliers and staff all came to me. I kept everyone informed and on the same page from the first call to the last guest leaving.</p></div></li>
+            <li><span class="n">02</span><div><span class="why-area">Planning</span><h3>I think three steps ahead</h3><p>I always have a backup plan for the backup plan. I time-block my days and build in buffer time for the surprises that always come. When something changes I already know what I'll do next. Planning is what gives me the freedom to stay calm.</p></div></li>
+            <li><span class="n">03</span><div><span class="why-area">Risk</span><h3>I ask what could go wrong</h3><p>I'd rather solve a problem before it happens than fix it after. Law taught me to read the small print. Accounting taught me to check every number. At Alter Domus I tracked down and resolved balance sheet discrepancies.</p></div></li>
+            <li><span class="n">04</span><div><span class="why-area">Delivery</span><h3>I finish what I start</h3><p>A plan only matters once it's delivered. I've led shift teams of up to 15 on the busiest nights of the year. At Alter Domus I reorganised how investor mail was handled and made the team 50% more efficient. I don't stop until the job is done properly.</p></div></li>
+            <li><span class="n">05</span><div><span class="why-area">Growth</span><h3>I learn fast</h3><p>When I started my MSc in September public speaking was my biggest fear. I've gained so much confidence since then and I keep getting better. I moved to a new city where I didn't know anyone and made it work. I take feedback well and I get better every week.</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="results">
+        <span class="label">Results so far</span>
+        <ul>
+          <li><span class="r-num">50%</span><span>faster team workflow at Alter Domus</span></li>
+          <li><span class="r-num">150</span><span>guests at events I planned and ran</span></li>
+          <li><span class="r-num">15</span><span>staff led on my busiest shifts</span></li>
+          <li><span class="r-num r-word">Employee of the Month</span><span>several times at New Look</span></li>
+        </ul>
+      </div>
+
+      <div class="cta cta-end">
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="li-link" href="https://www.linkedin.com/in/jade-costello" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="4" fill="currentColor"/><path d="M6.5 9.5h2.6V18H6.5zM7.8 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM10.9 9.5h2.5v1.2c.4-.7 1.3-1.4 2.7-1.4 2.8 0 3.3 1.8 3.3 4.2V18h-2.6v-4c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V18h-2.6z" fill="var(--bg)"/></svg>LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-title" hidden>
+      <div class="page-head">
+        <h1 id="about-title">A little about me</h1>
+        <p>MSc Project Management student at UCD Smurfit, with a background in law and accounting.</p>
+      </div>
+      <div class="charter" aria-label="Project charter">
+        <div class="charter-top"><span class="label">Project charter</span><span class="status">Status: on track</span></div>
+        <dl>
+          <dt>Project</dt><dd class="proj">Jade Mae Costello</dd>
+          <dt>Objective</dt><dd>A graduate project management or consulting role, starting September 2027.</dd>
+          <dt>In scope</dt><dd>Planning, budgets, leading teams and getting things done.</dd>
+          <dt>Out of scope</dt><dd>Plans that only work on paper.</dd>
+          <dt>Milestones</dt><dd><ul><li class="done">BA Law and Accounting, 2026</li><li class="done">Moved to Dublin and started my MSc</li><li class="next">MSc Project Management, 2027</li><li class="next">First project management role</li><li class="next">PMP certification</li></ul></dd>
+        </dl>
+      </div>
+      <div class="split">
+        <h2>Taking the leap</h2>
+        <div class="stack">
+          <p>Signing up for an MSc in Project Management at UCD Smurfit was scary. I had never lived in Dublin and I didn't know a single person here. Part of me wondered if I was even ready for a Master's. I had a real moment of self-doubt, but I went for it anyway.</p>
+          <p>Coming into this Master's I hadn't found my niche. I enjoyed my undergrad but I knew it wasn't quite me. I have now found it in project management. You can tell you've found your niche when other people start to notice it too. I'm only one semester in and I can't believe how much I've changed.</p>
+          <p>My confidence has grown so much both personally and professionally. When I walked in on my first day in September public speaking was probably my biggest fear. Now I'm comfortable standing up in front of a room. I can hold people's attention and speak with real confidence. It's a big skill to have built in such a short space of time. It will be invaluable in the career I want, where presenting plans and leading meetings are part of every day.</p>
+        </div>
+      </div>
+      <div class="split">
+        <h2>How I got here</h2>
+        <div class="stack">
+          <p>I've always been drawn to solving problems. Numbers came easily to me in school and that led me to accounting. Law appealed to the same side of me. I was fascinated by how a strong case is built from complex facts. Law also has more in common with project management than people think. Every project runs on contracts, regulations and risk. Law taught me to read the detail and spot problems before they happen. Accounting taught me to keep a close eye on the budget. Together they gave me a way of thinking that I use every day.</p>
+          <p>My four years at UL gave me a strong grounding in both. They also showed me what I didn't want. The day-to-day of law and accounting was more paperwork than problem solving. The part I loved was organising people, leading and getting things done. A summer at Property Partners Gallivan confirmed it. I watched the managing director run every project with full control of the detail. I knew that was how I wanted to work. Project management brings together everything I'm good at.</p>
+        </div>
+      </div>
+      <div class="split">
+        <h2>What's next</h2>
+        <div class="stack">
+          <p>I want a career in project delivery. That could mean planning major infrastructure projects. It could also mean working as a consultant to help businesses change how they work. Along the way I plan to become a certified Project Management Professional (PMP).</p>
+        </div>
+      </div>
+      <figure class="motto">
+        <span class="label">Words that shaped me</span>
+        <blockquote>
+          <p><span class="q" aria-hidden="true">&ldquo;</span>When it feels scary to jump, that is exactly when you jump. Otherwise, you end up staying in the same place your whole life.<span class="q" aria-hidden="true">&rdquo;</span></p>
+          <footer>Sarah Jessica Parker</footer>
+        </blockquote>
+      </figure>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" aria-labelledby="exp-title" hidden>
+      <div class="page-head">
+        <h1 id="exp-title">My experience</h1>
+        <p>Where I studied, every role I've had and the skills each one built.</p>
+      </div>
+      <div class="ea">
+        <div class="cvhead"><h2>Education</h2><p class="catch">Two degrees, one direction.</p></div>
+        <div class="ea-grid"><article class="ea-card" id="edu-ucd"><img src="images/smurfit-first-day.jpg" alt="Jade with classmates holding a #UCDSmurfit sign on her first day"><div class="ea-body"><span class="ea-when">2026 – 2027</span><h3>MSc Project Management</h3><p class="ea-sch">UCD Michael Smurfit Graduate Business School</p><p>Modules include Leading Project Teams, Strategic Management and Management of Projects and Change.</p><p class="ea-aw"><span>Certificate</span> Global Leadership Program</p></div></article><article class="ea-card" id="edu-ul"><img style="object-position: center 0%" src="images/ul-graduation.jpg" alt="Jade holding her University of Limerick degree at graduation"><div class="ea-body"><span class="ea-when">2022 – 2026</span><h3>BA Law and Accounting</h3><p class="ea-sch">University of Limerick</p><p>My final year project compared the insanity defence in Ireland with England and Wales.</p><p class="ea-aw"><span>Award</span> UL Employability Award 2025</p></div></article></div>
+      </div>
+      <div class="cv-all">
+        <div class="cvhead"><h2>Many roles, many skills</h2><p class="catch">Every job taught me something I still use.</p></div>
+        <table class="cv2">
+          <thead><tr><th scope="col">Role</th><th scope="col">When</th><th scope="col">What I did</th><th scope="col">Skills built</th></tr></thead>
+          <tbody>
+            <tr id="job-invigilator"><td><b>Exam Invigilator</b><span>December exams</span></td><td class="w" data-h="When">Dec 2026</td><td data-h="What I did">I set up the exam halls before each exam. I checked student ID cards and seating plans. I read out the exam rules and kept exact start and finish times. I gave time warnings and watched the room to make sure every exam ran fairly. I reported anything unusual. At the end I collected and counted every script so none went missing.</td><td><i>Integrity</i><i>Attention to detail</i><i>Time management</i></td></tr>
+            <tr id="job-bar"><td><b>Bar Supervisor</b><span>Francie Sheahan's Bar, Kerry</span></td><td class="w" data-h="When">2022 – 2026</td><td data-h="What I did">I ran the bar day to day and led shift teams of up to 15. I opened and closed the bar and cashed up the tills. I also looked after stock counts and orders. I planned weddings, parties and charity events for up to 150 guests. I was the main contact for clients and suppliers from the first call to the last guest out. I trained new staff and kept things calm when it got busy. I made sure we always served responsibly and followed licensing laws.</td><td><i>Leadership</i><i>Event planning</i><i>Client care</i></td></tr>
+            <tr id="job-alter-domus"><td><b>Fund Accountant Intern</b><span>Alter Domus, Cork</span></td><td class="w" data-h="When">Jan – Aug 2025</td><td data-h="What I did">I worked in a fund accounting team that looks after investment funds for international clients. I prepared monthly and quarterly reports for investors. I posted journals and reconciled cash and bank accounts. I checked fund valuations and fixed balance sheet differences before deadlines. I used eFront and Excel every day. I reorganised how investor emails were handled and made the team's workflow 50% faster.</td><td><i>Finance</i><i>Process improvement</i><i>Compliance</i></td></tr>
+            <tr id="job-poll"><td><b>Poll Clerk</b><span>Irish general and local elections</span></td><td class="w" data-h="When">2024</td><td data-h="What I did">I set up the polling station with the presiding officer before 7am. I then worked the full day until the close of poll. I checked each voter's identity and name against the register. I marked the register, stamped ballot papers and explained how to vote. I helped voters who needed assistance. At the end of the day I accounted for every ballot paper. I followed electoral law to the letter.</td><td><i>Compliance</i><i>Accuracy</i><i>Public service</i></td></tr>
+            <tr id="job-its4rent"><td><b>Account and Office Administrator</b><span>Property Partners Gallivan / Its4Rent, Kerry</span></td><td class="w" data-h="When">May – Sep 2024</td><td data-h="What I did">I kept the accounts and the office running for a property management and letting agency. I prepared monthly rent rolls and bank reconciliations and followed up on late rent. I organised the landlord, tenant and property databases so every file was easy to find. I was the first point of contact for landlords and tenants by phone, by email and at the front desk. I logged maintenance requests and passed them on to the right contractor.</td><td><i>Accounts</i><i>Organisation</i><i>Stakeholders</i></td></tr>
+            <tr id="job-new-look"><td><b>Sales Associate</b><span>New Look</span></td><td class="w" data-h="When">2022 – 2024</td><td data-h="What I did">I was trusted to open the store and set up the shop floor each morning. I ran the visual merchandising so new stock always looked its best. I served customers on the tills and handled returns and exchanges. I looked after the fitting rooms and took in deliveries. I kept the stockroom organised and packed online orders for collection. I was named Employee of the Month several times for the most digital receipt sign-ups when they launched.</td><td><i>Responsibility</i><i>Customer engagement</i><i>Retail operations</i></td></tr>
+            <tr id="job-airbnb"><td><b>Property Manager</b><span>Airbnb (self-managed), Kerry</span></td><td class="w" data-h="When">2021 – 2023</td><td data-h="What I did">I managed a holiday let on Airbnb from start to finish. I wrote the listing, took the photos and set the prices for each season. I answered guest messages quickly and handled over 50 summer check-ins. I organised the cleaning and laundry so same-day turnarounds were always ready on time. I kept a consistent 5-star rating.</td><td><i>Ownership</i><i>Customer service</i><i>Marketing</i></td></tr>
+            <tr id="job-cul-camp"><td><b>Cúl Camp Coach</b><span>GAA Cúl Camps</span></td><td class="w" data-h="When">Summer 2022</td><td data-h="What I did">Cúl Camps are the GAA's summer camps, where children learn Gaelic football and other skills through games. I ran my own group of over 20 children. I planned each day's drills and games to suit different ages and abilities. I worked with the other coaches to keep the day on schedule. I kept everyone safe, involved and having fun.</td><td><i>Leadership</i><i>Planning</i><i>Communication</i></td></tr>
+          </tbody>
+        </table>
+        <p class="cv-sum">Every one of these roles was a project in its own way. I planned ahead, led people, kept to strict rules and delivered on the day. From finance to hospitality, I've learned to settle in fast and add value wherever I go. That's what I'll bring to your team.</p>
+      </div>
+
+      <div class="split" id="skills">
+        <h2>My skills</h2>
+        <div class="skillset">
+          <div>
+            <h3>Interpersonal skills</h3>
+            <ul>
+              <li>Leadership</li>
+              <li>Stakeholder management</li>
+              <li>Communication</li>
+              <li>Emotional intelligence</li>
+              <li>Problem solving</li>
+              <li>Working under pressure</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Technical skills</h3>
+            <ul>
+              <li>Advanced Excel</li>
+              <li>Microsoft Project</li>
+              <li>Xero</li>
+              <li>eFront and Letman</li>
+              <li>Canva</li>
+              <li>AI productivity tools</li>
+              <li>Website design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAY IN THE LIFE -->
+    <section id="day-in-the-life" aria-labelledby="ditl-title" hidden>
+      <div class="page-head">
+        <h1 id="ditl-title">Two roles, one way of working</h1>
+        <p>A CV tells you what I've done. These two videos show you how I actually work.</p>
+      </div>
+      <div class="split">
+        <h2>Why these two videos?</h2>
+        <div class="stack">
+          <p>This website is all about my personal brand. I think the best way to show who I am is to let you spend a day with me. You'll see the real version and not just the highlights. That means the early starts, the busy moments and the bits that don't go to plan.</p>
+          <p>I planned my day the same way I'd plan a project. I broke it down into tasks and gave each one its own time block. I built in buffer time for the things that always pop up. Then I tracked how the day actually went against the plan. The captions on screen walk you through each block.</p>
+          <p>The second video is different. It's a highlight reel of real projects I've managed as a bar supervisor. Each one needed a plan, a team and a fixed deadline. The skills I used there are the same ones I'll bring to a project management role.</p>
+        </div>
+      </div>
+      <div class="ditl">
+        <article class="ditl-col">
+          <h2>A day as an MSc student</h2>
+          <video class="ditl-video" controls playsinline preload="metadata" poster="videos/day-in-the-life-poster.jpg"><source src="videos/day-in-the-life.mp4" type="video/mp4">Your browser can't play this video.</video>
+          <p class="ditl-note">It runs from my 8am alarm to my evening check-in. My time-block plan pops up along the way.</p>
+        </article>
+        <article class="ditl-col">
+          <h2>Projects I've managed at the bar</h2>
+          <video class="ditl-video" controls playsinline preload="metadata" poster="videos/bar-montage-poster.jpg"><source src="videos/bar-montage.mp4" type="video/mp4">Your browser can't play this video.</video>
+          <p class="ditl-note">Events I've set up, busy nights I've run and the trad sessions I coordinate.</p>
+          <ul class="skill-tags" aria-label="Transferable skills"><li>Event planning</li><li>Stakeholder management</li><li>Leading a team</li><li>Working under pressure</li><li>Client care</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section id="interests" aria-labelledby="int-title" hidden>
+      <div class="page-head">
+        <h1 id="int-title">Outside of education</h1>
+        <p>This is what matters to me when I'm not studying or working.</p>
+      </div>
+      <div class="split">
+        <h2>Travel</h2>
+        <div class="stack">
+          <div class="country-count"><span class="num">16</span><span>countries and counting</span></div>
+          <p>Travel is one of my favourite things. I've been to 16 countries so far and each one has taught me something new. I love learning how other cultures live and work.</p>
+          <p>Planning a trip is half the fun for me. I like having every detail sorted before I go. When a flight gets cancelled I stay calm and find another way.</p>
+          <p>I'm also a creature of habit. I've been back to Portugal more than 20 times. At this stage I could nearly be a tour guide there.</p>
+          <div class="photo-grid">
+            <figure><img src="images/prague-lennon-wall.jpg" alt="Jade standing in front of the colourful graffiti of the Lennon Wall in Prague" loading="lazy"><figcaption>Lennon Wall, Prague</figcaption></figure>
+            <figure><img src="images/vienna-st-stephens.jpg" alt="Jade in front of St. Stephen's Cathedral in Vienna" loading="lazy"><figcaption>St. Stephen's Cathedral, Vienna</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="split">
+        <h2>Family</h2>
+        <div class="stack">
+          <p>I grew up with my whole family less than ten minutes from my door. They have always been a big part of my life.</p>
+          <p>My older brother is my best friend and I'm very close to my parents. I also have more than 20 first cousins. We'll take any excuse to get together.</p>
+          <p>My Nan is the heart of our family. She is 92 and still going strong.</p>
+          <div class="family-photos">
+            <figure style="flex-grow: 1.341"><img src="images/family-now-crown.jpg" alt="Jade with some of her cousins around their Nan, who has a crown emoji on her head" loading="lazy"><figcaption>Me, my cousins and our Nan 👑</figcaption></figure>
+            <figure style="flex-grow: 1.071"><img src="images/jade-and-mom.jpg" alt="Jade and her mom at an outdoor concert" loading="lazy"><figcaption>Me and my mom</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="split">
+        <h2>Home in Kerry</h2>
+        <div class="stack">
+          <p>Home in Kerry is ten minutes from three beaches. When I'm home I'm on one of them most days. My golden doodle Vegas usually comes with me.</p>
+          <div class="pets">
+            <figure class="pet"><img src="images/kerry-sunset.jpg" alt="Jade sitting on the rocks watching the sun set over a Kerry beach" loading="lazy"><figcaption>Sunset on a Kerry beach</figcaption></figure>
+            <figure class="pet"><img src="images/dog.jpg" alt="Vegas, Jade's golden doodle, sitting in the boot of a car" loading="lazy"><figcaption>Vegas, my golden doodle</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="split">
+        <h2>My niche</h2>
+        <div class="stack">
+          <p>My niche is hair styling. Whenever I'm home my friends and family come to me before big nights out and special occasions. Curly blow-dries and upstyles are my favourite.</p>
+          <p>I love every minute of it. It's nearly therapeutic for me and the best way I know to switch off.</p>
+          <p>It takes a steady hand and an eye for detail. Getting a whole group ready on time takes good planning too. Some may say it's project management in a different form.</p>
+        </div>
+      </div>
+      <div class="split">
+        <h2>Staying active</h2>
+        <div class="stack">
+          <p>Exercise is how I switch off. I go for walks and I go to the gym. I also love reformer Pilates. It is my favourite way to reset after a busy week.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-labelledby="test-title" hidden>
+      <div class="page-head">
+        <h1 id="test-title">What people say</h1>
+        <p>Words from the people I've worked with.</p>
+      </div>
+      <div class="split">
+        <h2>From my manager</h2>
+        <div class="stack testimonial">
+          <blockquote>
+            <p>Jade worked with us at Francie Sheahan's from 2022 to 2026 and quickly became one of the most dependable people on our team. As bar supervisor she ran our busiest shifts with up to 15 staff. She has coordinated many parties and events for us and is highly skilled at bringing everything together.</p>
+            <p>She stays calm under pressure and always keeps the team on track. She's great fun and always up for a laugh, but when there's a job to be done you can count on her completely. I have no doubt she will be a valuable asset to any company lucky enough to have her.</p>
+            <footer>Noreen Gillespie, Manager, Francie Sheahan's Bar</footer>
+          </blockquote>
+        </div>
+      </div>
+      <div class="split">
+        <h2>From my MSc team</h2>
+        <div class="stack testimonial">
+          <blockquote>
+            <p>Jade is the most responsible person on our team. She always helps organise our work, provides insightful and constructive feedback, and is incredibly detail-oriented. Her reliability and dedication make her a valuable teammate, and I really appreciate having the opportunity to work with her.</p>
+            <footer>Irene, group member on my assigned MSc Project Management team, UCD Smurfit</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section id="faqs" aria-labelledby="faq-title" hidden>
+      <div class="page-head">
+        <h1 id="faq-title">Questions about me</h1>
+        <p>The things people usually ask, answered by me.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What kind of role are you looking for?</summary>
+          <div class="answer"><p>I'm looking for a graduate role where I can plan and deliver real projects from start to finish. Two paths excite me most.</p><ul><li><b>Project delivery.</b> I'd love to work as a graduate project manager, project planner or PMO analyst, particularly in infrastructure.</li><li><b>Consulting.</b> I'd also love a graduate consultant or analyst role. Financial services, business transformation and technology are the areas that interest me most.</li></ul><p>My Law and Accounting background means I'm comfortable with regulation, budgets and risk from day one.</p></div>
+        </details>
+        <details>
+          <summary>When can you start?</summary>
+          <div class="answer"><p>I'm available full time from September 2027, once my MSc is finished. I'm also looking for a summer internship that I can do alongside writing my capstone project.</p></div>
+        </details>
+        <details>
+          <summary>What do you bring to a project team?</summary>
+          <div class="answer"><p>Structure, for a start. I'm usually the one who sets up the shared documents, builds the plan and gets everyone moving. I also bring a mix that's hard to find. Accounting gave me an eye for budgets and detail. Law taught me to find the real issue quickly. Years of running busy events taught me to stay calm when things change by the minute.</p><p>I take the lead, but I listen and I want everyone's input. I'm also a realist, so the plans I make are ones a team can actually deliver.</p></div>
+        </details>
+        <details>
+          <summary>What tools do you use?</summary>
+          <div class="answer"><p>Excel, Microsoft Project, Xero, Canva and AI productivity tools. From my time in fund accounting I also know eFront, Letman and EQ.</p></div>
+        </details>
+        <details>
+          <summary>How do people describe you?</summary>
+          <div class="answer"><p>The two words I hear most are organised and driven. When I take something on I give it everything I have. I'm always keen to learn something new.</p><p>Managers often tell me I'm a natural at leading a team. Friends say I see problems from a different angle and find the fix others miss.</p><p>My parents often joke that I'm a realist. I like plans that are grounded and actually work.</p></div>
+        </details>
+        <details>
+          <summary>Are you open to relocating?</summary>
+          <div class="answer"><p>Yes. I'm an American citizen <svg class="flag" viewBox="0 0 19 10" width="21" height="11" role="img" aria-label="American flag"><rect width="19" height="10" fill="#fff"/><rect y="0.000" width="19" height="0.769" fill="#b22234"/><rect y="1.538" width="19" height="0.769" fill="#b22234"/><rect y="3.077" width="19" height="0.769" fill="#b22234"/><rect y="4.615" width="19" height="0.769" fill="#b22234"/><rect y="6.154" width="19" height="0.769" fill="#b22234"/><rect y="7.692" width="19" height="0.769" fill="#b22234"/><rect y="9.231" width="19" height="0.769" fill="#b22234"/><rect width="7.6" height="5.385" fill="#3c3b6e"/><circle cx="0.80" cy="0.75" r=".28" fill="#fff"/><circle cx="2.05" cy="0.75" r=".28" fill="#fff"/><circle cx="3.30" cy="0.75" r=".28" fill="#fff"/><circle cx="4.55" cy="0.75" r=".28" fill="#fff"/><circle cx="5.80" cy="0.75" r=".28" fill="#fff"/><circle cx="1.42" cy="1.80" r=".28" fill="#fff"/><circle cx="2.67" cy="1.80" r=".28" fill="#fff"/><circle cx="3.92" cy="1.80" r=".28" fill="#fff"/><circle cx="5.17" cy="1.80" r=".28" fill="#fff"/><circle cx="0.80" cy="2.85" r=".28" fill="#fff"/><circle cx="2.05" cy="2.85" r=".28" fill="#fff"/><circle cx="3.30" cy="2.85" r=".28" fill="#fff"/><circle cx="4.55" cy="2.85" r=".28" fill="#fff"/><circle cx="5.80" cy="2.85" r=".28" fill="#fff"/><circle cx="1.42" cy="3.90" r=".28" fill="#fff"/><circle cx="2.67" cy="3.90" r=".28" fill="#fff"/><circle cx="3.92" cy="3.90" r=".28" fill="#fff"/><circle cx="5.17" cy="3.90" r=".28" fill="#fff"/><circle cx="0.80" cy="4.95" r=".28" fill="#fff"/><circle cx="2.05" cy="4.95" r=".28" fill="#fff"/><circle cx="3.30" cy="4.95" r=".28" fill="#fff"/><circle cx="4.55" cy="4.95" r=".28" fill="#fff"/><circle cx="5.80" cy="4.95" r=".28" fill="#fff"/></svg> so I can work in the US. I'd love a few years in Dublin first and then a move to the US.</p></div>
+        </details>
+        <details>
+          <summary>What's a project you're proudest of?</summary>
+          <div class="answer"><p>A Confirmation party for more than 100 guests that I managed on my own at the bar. The bar stayed open to the public the whole time.</p><p>I set up all the decorations myself. I coordinated with the caterer and kept in close contact with the family so the day went the way they wanted. At the same time I kept the rest of the bar running smoothly on a busy night.</p><p>It was like running two projects at once with one deadline. The family had a brilliant day and our regulars never noticed the extra pressure. That's the kind of work I love.</p></div>
+        </details>
+        <details>
+          <summary>What's your go-to way to switch off?</summary>
+          <div class="answer"><p>Time with my friends is my favourite way to switch off. When I'm home in Kerry, a long walk on the beach with my golden doodle, Vegas, is hard to beat.</p></div>
+        </details>
+        <details>
+          <summary>What gets you out of bed in the morning?</summary>
+          <div class="answer"><p>I'm ambitious and I want to do well. My parents have invested a lot in my education and I want to make that worth it for them. I also want a career I genuinely enjoy, where I can see the difference my work makes.</p></div>
+        </details>
+      </div>
+      <div class="split">
+        <h2>Risks of hiring me</h2>
+        <div class="stack">
+          <p>Every good project has a risk register. Here's mine.</p>
+          <table class="risks">
+            <thead><tr><th scope="col">Risk</th><th scope="col">Likelihood</th><th scope="col">Mitigation</th></tr></thead>
+            <tbody>
+              <tr><td>Deadlines become non-negotiable.</td><td data-h="Likelihood"><span class="lvl">Certain</span></td><td data-h="Mitigation">Plan your holidays early.</td></tr>
+              <tr><td>She will reconcile every cent of the budget.</td><td data-h="Likelihood"><span class="lvl">Very high</span></td><td data-h="Mitigation">Expect the budget report before you ask for it.</td></tr>
+              <tr><td>Stand-ups will start on time.</td><td data-h="Likelihood"><span class="lvl">High</span></td><td data-h="Mitigation">Don't be late.</td></tr>
+              <tr><td>Your clients will ask for her by name.</td><td data-h="Likelihood"><span class="lvl">Medium</span></td><td data-h="Mitigation">Learn to share.</td></tr>
+              <tr><td>She will have a backup plan for the backup plan.</td><td data-h="Likelihood"><span class="lvl">Certain</span></td><td data-h="Mitigation">Enjoy never being caught out.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title" hidden>
+      <div class="contact-grid">
+        <div class="page-head">
+          <h1 id="contact-title">Let's talk</h1>
+          <p>I'd love to hear from you. It could be about a role or a project. It could just be a chat over coffee. The quickest way to reach me is by email or on LinkedIn.</p>
+          <p>I'm a US citizen so I'm also open to roles in the USA.</p>
+          <div class="avail"><span class="status">Available from September 2027</span><p>I'll be free to work full time once I finish my MSc. I'm also looking for a summer internship in 2027.</p></div>
+        </div>
+        <div>
+        <h2 class="eyebrow-sm">Contact me</h2>
+        <ul class="contact-links">
+          <li>
+            <a href="tel:+353874422012">
+              <span class="label">Phone</span>
+              <span class="contact-value">087 442 2012</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:jadecostello101@gmail.com">
+              <span class="label">Email</span>
+              <span class="contact-value">jadecostello101@gmail.com</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:jade.costello@ucdconnect.ie">
+              <span class="label">College email</span>
+              <span class="contact-value">jade.costello@ucdconnect.ie</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/jade-costello" target="_blank" rel="noopener">
+              <span class="label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/jade-costello</span>
+              <span class="arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="files/Jade-Mae-Costello-CV.pdf" class="cv-link" download="Jade-Mae-Costello-CV.pdf" target="_blank" rel="noopener">
+              <span class="label">CV</span>
+              <span class="contact-value">Download my CV (PDF)</span>
+              <span class="arrow" aria-hidden="true">&darr;</span>
+            </a>
+          </li>
+        </ul>
+        </div>
+      </div>
+
+      <div class="msg">
+        <div class="msg-intro">
+          <p class="eyebrow-sm">Or I'll contact you</p>
+          <h2>Have a role or project in mind?</h2>
+          <p>Tell me a little about your team and what you need. Leave your details below. I'll get back to you within two working days.</p>
+          <p class="aside">Maybe you just want to chat about project management. That's welcome too.</p>
+        </div>
+        <form class="msg-form" id="msg-form" novalidate>
+          <p class="req">All fields are required unless marked optional.</p>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-org">Company or organisation</label><input id="f-org" name="org" autocomplete="organization"><span class="hint">Optional</span></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"><span class="hint">Optional. Add it if you'd rather talk on the phone.</span></div>
+          <div class="field full"><label for="f-reason">What's it about?</label>
+            <select id="f-reason" name="reason" required>
+              <option value="">Choose one</option>
+              <option>A graduate or project management role</option>
+              <option>A summer internship in 2027</option>
+              <option>Networking or a coffee chat</option>
+              <option>A question about my work</option>
+            </select></div>
+          <div class="field full"><label for="f-msg">Your message</label><textarea id="f-msg" name="message" required></textarea></div>
+          <div class="send"><button class="btn" type="submit">Send message</button><span class="hint">This opens your email app with your message ready to send.</span></div>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap f-grid">
+    <div class="f-brand">
+      <a class="f-logo" href="#home" aria-label="Jade Mae Costello, home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="2" fill="none" stroke="#fdfcfa" stroke-width="1.5"/><text x="24" y="29" text-anchor="middle" font-family="Libre Caslon Display, Georgia, serif" font-size="19" letter-spacing="1" fill="#fdfcfa">JMC</text><rect x="14" y="35" width="20" height="1.6" fill="#e6a5bd"/></svg><span class="wm"><span>Jade Mae</span><span>Costello</span></span></a>
+      <p class="f-place">Kerry · Dublin</p>
+      <p>MSc Project Management, UCD Smurfit</p>
+      <p class="f-contact"><a href="tel:+353874422012">087 442 2012</a><br><a href="mailto:jadecostello101@gmail.com">jadecostello101@gmail.com</a></p>
+    </div>
+    <nav class="f-col" aria-label="Explore">
+      <h2>Explore</h2>
+      <ul><li><a href="#about">About Me</a></li><li><a href="#experience">My Experience</a></li><li><a href="#day-in-the-life">See Me in Action</a></li><li><a href="#interests">Outside of education</a></li></ul>
+    </nav>
+    <nav class="f-col" aria-label="More">
+      <h2>More</h2>
+      <ul><li><a href="#testimonials">Testimonials</a></li><li><a href="#faqs">FAQs</a></li><li><a href="#contact">Contact</a></li></ul>
+    </nav>
+    <div class="f-col">
+      <h2>Connect</h2>
+      <ul><li><a href="https://www.linkedin.com/in/jade-costello" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="#contact">Send me a message</a></li><li><a href="files/Jade-Mae-Costello-CV.pdf" download="Jade-Mae-Costello-CV.pdf" target="_blank" rel="noopener">Download my CV</a></li></ul>
+      <p class="f-avail"><span></span>Available from September 2027</p>
+    </div>
+  </div>
+  <div class="wrap f-base">
+    <span>© 2026 Jade Mae Costello</span>
+    <span>Built for MSc Management of Projects and Change, UCD Smurfit</span>
+  </div>
+</footer>
+
+<div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="w-name" hidden>
+  <div class="box">
+    <div class="top"><img src="images/avatar.jpg" alt=""><div><small>Welcome</small><h2 id="w-name">Jade Mae Costello</h2></div></div>
+    <div class="rule"></div>
+    <div class="log" aria-live="polite"></div>
+    <div class="foot"><div class="chips"></div><button class="skip" type="button">Skip</button></div>
+  </div>
+</div>
+<div class="tourbar" id="tourbar" role="region" aria-label="Site tour"><span>Full tour · <b id="t-page">Home</b> · <span id="t-step">1 of 8</span></span><span><button class="end" type="button" id="t-end">End tour</button> <button class="next" type="button" id="t-next">Next</button></span></div>
+
+<script>
+(function () {
+  var ids = ["home", "about", "experience", "day-in-the-life", "interests", "testimonials", "faqs", "contact"];
+  function show() {
+    var id = (location.hash || "#home").slice(1), target = null;
+    if (ids.indexOf(id) === -1) {
+      var el = id && document.getElementById(id), sec = el && el.closest("section");
+      if (sec && ids.indexOf(sec.id) !== -1) { target = el; id = sec.id; } else id = "home";
+    }
+    ids.forEach(function (s) { document.getElementById(s).hidden = s !== id; });
+    document.querySelectorAll("nav a").forEach(function (a) {
+      if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+    requestAnimationFrame(drawDeps);
+    if (target) {
+      var rvT = target.closest(".rv") || (target.classList.contains("rv") ? target : null); if (rvT) { rvT.style.transition = "none"; rvT.classList.add("in"); void rvT.offsetWidth; rvT.style.transition = ""; }
+      requestAnimationFrame(function () { target.scrollIntoView({ block: "start" }); target.classList.remove("flash"); void target.offsetWidth; target.classList.add("flash"); });
+    } else { window.scrollTo(0, 0); requestAnimationFrame(function () { window.scrollTo(0, 0); }); }
+  }
+  var hdr = document.querySelector("header"), tog = document.querySelector(".menu-toggle");
+  tog.addEventListener("click", function () { var o = hdr.classList.toggle("open"); tog.setAttribute("aria-expanded", o ? "true" : "false"); tog.textContent = o ? "Close" : "Menu"; });
+  document.querySelectorAll("nav a").forEach(function (a) { a.addEventListener("click", function () { hdr.classList.remove("open"); tog.setAttribute("aria-expanded", "false"); tog.textContent = "Menu"; }); });
+
+  function drawDeps() {
+    var svg = document.querySelector(".g-deps"); if (!svg || !svg.getClientRects().length) return;
+    var box = svg.getBoundingClientRect();
+    svg.querySelectorAll("path.dep").forEach(function (p) { p.remove(); });
+    function r(id) { var e = document.getElementById(id).getBoundingClientRect(); return { l: e.left - box.left, r: e.right - box.left, t: e.top - box.top, b: e.bottom - box.top, cx: e.left + e.width / 2 - box.left, cy: e.top + e.height / 2 - box.top }; }
+    function add(d) { var p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("class", "dep"); p.setAttribute("d", d); p.setAttribute("marker-end", "url(#arrowhead)"); svg.appendChild(p); }
+    var a = r("dep-ul"), b = r("dep-msc"), c = r("dep-msc-end"), m = r("dep-role");
+    var mx = (a.r + b.l) / 2;
+    add("M" + a.r + " " + a.cy + " H" + mx + " V" + b.cy + " H" + (b.l - 1));
+    add("M" + (c.r - 3) + " " + c.b + " V" + (m.t - 2));
+  }
+  window.addEventListener("resize", drawDeps);
+  window.addEventListener("load", drawDeps);
+  if (document.fonts) document.fonts.ready.then(drawDeps);
+  var sp = document.querySelector(".splash");
+  if (sp) { sp.addEventListener("click", function () { sp.classList.add("gone"); }); sp.addEventListener("animationend", function (e) { if (e.animationName === "splash-out") sp.classList.add("gone"); }); }
+  window.addEventListener("hashchange", show);
+  show();
+  window.addEventListener("load", function () { var h = location.hash.slice(1); if (!h || ids.indexOf(h) !== -1) window.scrollTo(0, 0); });
+})();
+document.getElementById("msg-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target;
+  if (!f.reportValidity()) return;
+  var v = function (n) { return f.elements[n].value.trim(); };
+  var body = v("message") + "\n\n" + v("name") + (v("org") ? "\n" + v("org") : "") + "\n" + v("email") + (v("phone") ? "\n" + v("phone") : "");
+  var url = "mailto:jadecostello101@gmail.com?subject=" + encodeURIComponent(v("reason") + " - " + v("name")) + "&body=" + encodeURIComponent(body);
+  var a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener"; document.body.appendChild(a); a.click(); a.remove();
+  var h = f.querySelector(".send .hint"); if (h) h.textContent = "Your email app should open now. If not, email me at jadecostello101@gmail.com.";
+});
+(function () {
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var sel = ".page-head, .testimonial, .split, .places-strip, .motto, .cta-end, .charter, .why-list > li, .skills > li, .edu-item, .cv-all .cvhead, .cv2 tbody tr, .cv-sum, .prod, .ditl-col, .photo-grid figure, .family-photos figure, .pet, .faq details, .risks tbody tr, .contact-links > li, .msg-intro, .msg-form";
+  var els = document.querySelectorAll("main " + sel);
+  document.documentElement.classList.add("js-reveal");
+  var g = document.querySelector("main .gantt"); if (g) { g.classList.add("rv", "fade"); }
+  var io = new IntersectionObserver(function (entries) {
+    var n = 0;
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.style.setProperty("--d", Math.min(n++ * 150, 750) + "ms");
+      e.target.classList.add("in");
+      io.unobserve(e.target);
+    });
+  }, { rootMargin: "0px 0px -15% 0px", threshold: 0.12 });
+  els.forEach(function (el) { el.classList.add("rv"); io.observe(el); });
+  if (g) io.observe(g);
+  window.addEventListener("hashchange", function () {
+    setTimeout(function () {
+      var sec = document.querySelector("main section:not([hidden])"); if (!sec) return;
+      var tg = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
+      if (tg && tg !== sec) return;
+      sec.querySelectorAll(".rv.in").forEach(function (el) { el.classList.remove("in"); el.style.removeProperty("--d"); });
+      void sec.offsetHeight;
+      sec.querySelectorAll(".rv:not(.in)").forEach(function (el) { io.observe(el); });
+    }, 0);
+  });
+})();
+(function () {
+  var dl = null;
+  if (window.claude && claude.use) claude.use("downloads").then(function (d) { dl = d; }).catch(function () {});
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[download]");
+    if (!a || !dl) return;
+    e.preventDefault();
+    fetch(a.getAttribute("href")).then(function (r) { return r.blob(); })
+      .then(function (b) { return dl.save({ filename: a.getAttribute("download"), data: b }); })
+      .catch(function () {});
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var w = document.getElementById("welcome"), bar = document.getElementById("tourbar");
+  var log = w.querySelector(".log"), chips = w.querySelector(".chips");
+  var ids = ["home", "about", "experience", "day-in-the-life", "interests", "testimonials", "faqs", "contact"];
+  var names = ["Home", "About Me", "My Experience", "See Me in Action", "Outside of education", "Testimonials", "FAQs", "Contact"];
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, run = 0, step = 0;
+  try { if (sessionStorage.getItem("seenWelcome")) return; sessionStorage.setItem("seenWelcome", "1"); } catch (e) {}
+  var h = location.hash.slice(1); if (h && h !== "home") return;
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, reduce ? 0 : ms); }); }
+  function line(t, cls) { var p = document.createElement("p"); p.textContent = t; if (cls) p.className = cls; log.appendChild(p); return p; }
+  async function say(lines, id) {
+    for (var i = 0; i < lines.length; i++) {
+      if (id !== run) return false;
+      var d = document.createElement("div"); d.className = "dots"; d.innerHTML = "<i></i><i></i><i></i>"; log.appendChild(d);
+      await wait(Math.min(1200, 400 + lines[i].length * 11)); d.remove();
+      if (id !== run) return false;
+      line(lines[i]); await wait(180);
+    }
+    return true;
+  }
+  function ask(opts, id) {
+    if (id !== run) return;
+    chips.innerHTML = "";
+    opts.forEach(function (o) {
+      var b = document.createElement("button"); b.type = "button"; b.textContent = o[0];
+      b.onclick = async function () { chips.innerHTML = ""; line(o[0], "me"); await wait(450); o[1](id); };
+      chips.appendChild(b);
+    });
+  }
+  function close() { run++; w.classList.add("out"); setTimeout(function () { w.hidden = true; }, 500); }
+  async function quick(id) {
+    if (!await say(["Here's me in a nutshell.", "I graduated in Law and Accounting from the University of Limerick.", "I've supervised teams of up to 15 and run events for up to 150 guests.", "At Alter Domus I improved a fund team's workflow by 50%.", "I'm available full time from September 2027."], id)) return;
+    ask([["Enter the site", close]], id);
+  }
+  async function full(id) {
+    if (!await say(["Great. I'll take you through it page by page."], id)) return;
+    await wait(500); if (id !== run) return;
+    close(); step = 0; go(); bar.classList.add("on");
+  }
+  function go() {
+    if (location.hash !== "#" + ids[step]) location.hash = ids[step];
+    document.getElementById("t-page").textContent = names[step];
+    document.getElementById("t-step").textContent = (step + 1) + " of 8";
+    document.getElementById("t-next").textContent = step < 7 ? "Next: " + names[step + 1] + " \u2192" : "Finish";
+  }
+  document.getElementById("t-next").onclick = function () { if (step < 7) { step++; go(); } else bar.classList.remove("on"); };
+  document.getElementById("t-end").onclick = function () { bar.classList.remove("on"); };
+  w.querySelector(".skip").onclick = close;
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !w.hidden) close(); });
+  w.hidden = false;
+  async function start() {
+    var id = ++run;
+    if (!await say(["Hi, I'm Jade.", "Thanks for visiting my website.", "I'm an MSc Project Management student at UCD Smurfit with a background in law and accounting.", "Would you like a quick tour or the full tour?"], id)) return;
+    ask([["Quick tour", quick], ["Full tour", full]], id);
+  }
+  setTimeout(start, document.documentElement.classList.contains("no-intro") ? 500 : 1900);
+})();
+</script>
+
+</body>
+</html>
